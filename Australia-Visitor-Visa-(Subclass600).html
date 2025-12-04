@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dazire Immigration | Visa & Immigrations Agency HTML Template | Home Page 03 Dark</title>
+<!-- Stylesheets -->
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link href="css/style-dark.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="lo (1).png" type="image/x-icon">
+<link rel="icon" href="lo (1).png" type="image/x-icon">
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+<!-- Real WhatsApp Floating Chat Button -->
+<a
+  href="https://wa.me/61430320381"
+  target="_blank"
+  rel="noopener"
+  title="Chat on WhatsApp"
+  class="whatsapp-float-btn"
+>
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+    alt="WhatsApp"
+    style="width:42px; height:42px; display:block;"
+  />
+</a>
+
+<style>
+.whatsapp-float-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 28px;
+  z-index: 9999;
+  background: #25d366;
+  border-radius: 50%;
+  box-shadow: 0 4px 16px rgba(50, 50, 50, 0.18), 0 1.5px 4px rgba(36, 175, 77, 0.12);
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: box-shadow 0.2s, transform 0.2s;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+.whatsapp-float-btn:hover {
+  box-shadow: 0 8px 28px rgba(21, 201, 76, 0.35), 0 2px 8px rgba(40, 200, 80, 0.21);
+  transform: scale(1.12) rotate(-6deg);
+  background: #20ba5a;
+}
+</style>
+
+</head>
+
+<body>
+<!-- Responsive Header with Sidebar Style Mobile Menu & Desktop Vertical Multi Dropdown -->
+<div id="header"></div>
+
+<script>
+  fetch("header.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("header").innerHTML = data;
+    });
+</script>
+
+ <style>
+     /* Dazire Immigration - Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-blue: #1E5A8E;
+  --accent-gold: #F5B942;
+  --dark-blue: #143d5e;
+  --light-gold: #f7c865;
+  --background: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-light: #999999;
+  --border-color: #e5e5e5;
+  --success-green: #4CAF50;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background: var(--background);
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background: var(--accent-gold);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--light-gold);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(245, 185, 66, 0.4);
+}
+
+.btn-outline {
+  background: var(--light-gold);
+  color: var(--primary-blue);
+  border: 2px solid var(--primary-blue);
+}
+
+.btn-outline:hover {
+  background: var(--primary-blue);
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(30, 90, 142, 0.7) 0%, rgba(20, 61, 94, 0.85) 100%);
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 2rem;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  opacity: 0.95;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+/* Section */
+.section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--primary-blue);
+}
+
+.section-subtitle {
+  font-size: 1.125rem;
+  text-align: center;
+  color: var(--text-secondary);
+  max-width: 700px;
+  margin: -2rem auto 3rem;
+}
+
+/* Cards */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.card-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--accent-gold), var(--light-gold));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+.card h3 {
+  font-size: 1.5rem;
+  color: var(--primary-blue);
+  margin-bottom: 1rem;
+}
+
+.card p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Benefits */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.benefit-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.benefit-icon {
+  width: 50px;
+  height: 50px;
+  background: var(--accent-gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.benefit-content h4 {
+  font-size: 1.125rem;
+  color: var(--primary-blue);
+  margin-bottom: 0.5rem;
+}
+
+.benefit-content p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+/* Why Choose Section */
+.why-choose {
+  background: var(--primary-blue);
+  color: white;
+  padding: 4rem 2rem;
+}
+
+.why-choose .section-title {
+  color: white;
+}
+
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.why-item {
+  text-align: center;
+}
+
+.why-icon {
+  width: 70px;
+  height: 70px;
+  background: var(--accent-gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  font-size: 2rem;
+}
+
+.why-item h4 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.why-item p {
+  opacity: 0.9;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.25rem;
+  }
+
+  .hero p {
+    font-size: 1.125rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+    </style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+    <img src="images/visa/GSM_skilled_migration_hero_11b46cc9.png"Australia Visitor Visa" class="hero-image">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1 style="color: white;">Explore Australia with Visitor Visa (Subclass 600)</h1>
+        <p>Flexible visa options for tourists, family visitors, and short-term business travelers – No sponsorship required for most streams</p>
+        <div class="hero-buttons">
+            <a href="page-services.html" class="btn btn-primary">Check Your Eligibility</a>
+            <a href="page-contact.html" class="btn btn-outline">Book Consultation</a>
+        </div>
+    </div>
+</section>
+
+<!-- Introduction -->
+<div class="container">
+    <p style="font-size: 1.125rem; text-align: center; max-width: 900px; margin: 0 auto; color: var(--text-secondary);">
+        Planning a holiday, visiting family, or looking to explore new business opportunities in Australia? The Visitor Visa (Subclass 600) lets you experience Australia for up to 12 months, with multiple streams tailored for tourists, family visits, or short-term business trips. Start your application today and discover Australia’s beauty and culture with expert guidance.
+    </p>
+</div>
+
+<style>
+  .section-flex {
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+    margin-bottom: 4rem;
+    flex-wrap: wrap;
+  }
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  .content-left {
+    flex: 1 1 60%;
+  }
+  .section-image {
+    flex: 1 1 35%;
+    display: flex;
+    justify-content: center;
+  }
+  .section-image img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+  .section-title {
+    font-size: 2.4rem;
+    color: #1e4d72;
+    margin-bottom: 1.5rem;
+  }
+  .cards-grid, .benefits-grid, .why-choose-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 2rem;
+  }
+  .card, .benefit-item, .why-item {
+    background: #f0f4f8;
+    border-radius: 12px;
+    padding: 1.8rem;
+    box-shadow: 0 4px 18px rgba(31,38,135,0.08);
+    margin-bottom: 1rem;
+  }
+  .card h3, .benefit-item h4, .why-item h4 {
+    color: #25476a;
+    margin-bottom: 1rem;
+  }
+  .card p, .benefit-item p, .why-item p {
+    color: #556978;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+</style>
+
+<!-- Visitor Visa Section -->
+<section class="section flex-container light-bg">
+  <div class="content-left">
+    <h2 class="section-title">Streams Under Visitor Visa Subclass 600</h2>
+    <div class="grid-responsive">
+      <div class="card-box">
+        <h3>Tourist Stream</h3>
+        <p>For those visiting Australia for holidays, sightseeing, or to meet friends and family. Stay for up to 12 months with a flexible application process.</p>
+      </div>
+      <div class="card-box">
+        <h3>Sponsored Family Stream</h3>
+        <p>For visitors who have an eligible family sponsor in Australia. The sponsor may provide a bond as assurance and help with your application.</p>
+      </div>
+      <div class="card-box">
+        <h3>Business Visitor Stream</h3>
+        <p>Short-term visa for attending conferences, business meetings, or negotiations in Australia. Not valid for work or selling products.</p>
+      </div>
+      <div class="card-box">
+        <h3>Approved Destination Status (ADS) Stream</h3>
+        <p>Special group-tour arrangement for citizens of certain countries. Mostly relevant for organized group tourism.</p>
+      </div>
+      <div class="card-box">
+        <h3>Frequent Traveller Stream</h3>
+        <p>Tailored for frequent visitors from certain countries for personal or business reasons. Multiple entries allowed.</p>
+      </div>
+    </div>
+  </div>
+  <div class="section-image">
+    <img src="Visa/australia.png" alt="Visitor Visa Australia" />
+  </div>
+</section>
+
+<!-- Benefits Section -->
+<section class="section flex-container grey-bg">
+  <div class="content-left">
+    <h2 class="section-title">Benefits of Visitor Visa 600</h2>
+    <div class="grid-responsive">
+      <div class="benefit-box">
+        <h4>Flexible Stay Options</h4>
+        <p>Choose from 3, 6, or 12 months stay based on your need and stream.</p>
+      </div>
+      <div class="benefit-box">
+        <h4>Multiple Entry Options</h4>
+        <p>Single or multiple entry visas available; travel in and out of Australia as permitted.</p>
+      </div>
+      <div class="benefit-box">
+        <h4>Tourism and Family Visits</h4>
+        <p>Perfect for holidays, meeting loved ones, or exploring Australia's sights.</p>
+      </div>
+      <div class="benefit-box">
+        <h4>Simple Online Application</h4>
+        <p>Streamlined application and fast processing options available.</p>
+      </div>
+      <div class="benefit-box">
+        <h4>Bring Family Members</h4>
+        <p>Include children or other family on your visa application, as allowed.</p>
+      </div>
+      <div class="benefit-box">
+        <h4>Short Study Allowed</h4>
+        <p>Study or train for up to 3 months during your visit.</p>
+      </div>
+    </div>
+  </div>
+  <div class="section-image">
+    <img src="Visa/visitor.png" alt="Visitor Visa Benefits" />
+  </div>
+</section>
+
+<!-- Visa Application Process Section -->
+<section class="section flex-container light-bg">
+  <div class="content-left">
+    <h2 class="section-title">How to Apply for Visitor Visa 600</h2>
+    <div class="grid-responsive">
+      <div class="card-box">
+        <h3>Choose the Right Stream</h3>
+        <p>Select your suitable visa stream – Tourist, Sponsored Family, Business, ADS or Frequent Traveller.</p>
+      </div>
+      <div class="card-box">
+        <h3>Prepare Required Documents</h3>
+        <p>Gather passport copies, financial proof, invitation letters, health/travel insurance and cover letter.</p>
+      </div>
+      <div class="card-box">
+        <h3>Submit Online Application</h3>
+        <p>Apply via the official Australian immigration portal, attach documents, and pay the required fee (starting from AUD $190).</p>
+      </div>
+      <div class="card-box">
+        <h3>Biometrics & Medical (if required)</h3>
+        <p>Attend biometrics appointment or health checkups if instructed.</p>
+      </div>
+      <div class="card-box">
+        <h3>Visa Outcome</h3>
+        <p>Receive your visa result digitally and start planning your trip to Australia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Dazire Section -->
+<section class="section flex-container blue-bg white-text">
+  <div class="content-left">
+    <h2 class="section-title" style="color: white;">Why Apply with Dazire Immigration</h2>
+    <div class="grid-responsive">
+      <div class="highlight-box">
+        <h4>Visa Expertise</h4>
+        <p>Hundreds of successful visa approvals for all 600 visa streams.</p>
+      </div>
+    
+      <div class="highlight-box">
+        <h4>Full Document Support</h4>
+        <p>From financials to invitations, get expert help with every document step.</p>
+      </div>
+      <div class="highlight-box">
+        <h4>Updated Information</h4>
+        <p>Latest info on visa streams, fees, and document rules.</p>
+      </div>
+      <div class="highlight-box">
+        <h4>Registered Advisors</h4>
+        <p>MARA-registered consultation for trusted and fair process.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Base styling */
+  body {
+    font-family: 'Inter', sans-serif;
+    margin: 0; padding: 0;
+    background: #fff;
+    color: #1a1a1a;
+    line-height: 1.6;
+  }
+
+  .section {
+    width: 100%;
+    padding: 40px 20px;
+    box-sizing: border-box;
+  }
+
+  .flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+  }
+
+  .content-left {
+    flex: 1 1 60%;
+    min-width: 280px;
+  }
+
+  .section-title {
+    font-size: 2.4rem;
+    color: #1e4d72;
+    margin-bottom: 1.6rem;
+  }
+
+  .grid-responsive {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.8rem;
+  }
+
+  /* Boxes styling */
+  .card-box, .benefit-box, .highlight-box {
+    background: #fff;
+    border-radius: 10px;
+    padding: 1.5rem 1.2rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+    transition: all 0.3s ease;
+  }
+  .card-box:hover, .benefit-box:hover, .highlight-box:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    transform: translateY(-4px);
+  }
+
+  .card-box h3, .benefit-box h4, .highlight-box h4 {
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    color: #25476a;
+  }
+
+  .card-box p, .benefit-box p, .highlight-box p {
+    font-size: 1rem;
+    color: #586a7a;
+    margin: 0;
+  }
+
+  .section-image {
+    flex: 1 1 35%;
+    min-width: 280px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .section-image img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+
+  /* Background Colors */
+  .light-bg {
+    background: #f8f9fa;
+  }
+
+  .grey-bg {
+    background: #eef2f6;
+  }
+
+  .blue-bg {
+    background: #154360;
+    color: white;
+  }
+
+  .white-text {
+    color: white;
+  }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .flex-container {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .content-left, .section-image {
+      flex: 1 1 100%;
+      margin-bottom: 2rem;
+    }
+    .section-title {
+      font-size: 2rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .section-title {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+    }
+  }
+</style>
+
+
+
+<!-- -------------------------- -->
+ <!-- Main Footer -->
+
+ 
+  
+  <!-- Main Footer -->
+ <div id="footer"></div>
+
+<script>
+  fetch("footer.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("footer").innerHTML = data;
+    });
+</script>
+
+
+
+
+</div><!-- End Page Wrapper -->
+
+<script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="js/jquery.js"></script> 
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/odometer.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/jquery-scrolltofixed-min.js"></script>
+<script src="js/splitType.js"></script>
+<script src="js/swipper.min.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/script.js"></script>
+<script>
+    $(document).ready(function() {
+        var scroll_childs = $('.scroll-to-fixed-child');
+
+        for (var i = 0, length = scroll_childs.length; i < length; i++) {
+            var scroll_child = $(scroll_childs[i]);
+
+            scroll_child.scrollToFixed({
+                marginTop: $('header').outerHeight(true) + 10,
+                zIndex: 2,
+                spacerClass: 'd-none',
+                removeOffsets: true,
+                limit: function() {
+                    var parent = this.parents('.scroll-to-fixed-parent');
+                    return parent.offset().top + parent.outerHeight(true) - this.outerHeight(true) - 20;
+
+                }
+            });
+        }
+    });
+</script>
+
+
+</script>
+</body>
+</html>

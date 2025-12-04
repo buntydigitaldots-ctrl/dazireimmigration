@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dazire Immigration | Visa & Immigrations Agency HTML Template | Home Page 03 Dark</title>
+<!-- Stylesheets -->
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link href="css/style-dark.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="lo (1).png" type="image/x-icon">
+<link rel="icon" href="lo (1).png" type="image/x-icon">
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+<!-- Real WhatsApp Floating Chat Button -->
+<a
+  href="https://wa.me/61430320381"
+  target="_blank"
+  rel="noopener"
+  title="Chat on WhatsApp"
+  class="whatsapp-float-btn"
+>
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+    alt="WhatsApp"
+    style="width:42px; height:42px; display:block;"
+  />
+</a>
+
+<style>
+.whatsapp-float-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 28px;
+  z-index: 9999;
+  background: #25d366;
+  border-radius: 50%;
+  box-shadow: 0 4px 16px rgba(50, 50, 50, 0.18), 0 1.5px 4px rgba(36, 175, 77, 0.12);
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: box-shadow 0.2s, transform 0.2s;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+.whatsapp-float-btn:hover {
+  box-shadow: 0 8px 28px rgba(21, 201, 76, 0.35), 0 2px 8px rgba(40, 200, 80, 0.21);
+  transform: scale(1.12) rotate(-6deg);
+  background: #20ba5a;
+}
+</style>
+
+</head>
+
+<body>
+<!-- Responsive Header with Sidebar Style Mobile Menu & Desktop Vertical Multi Dropdown -->
+<div id="header"></div>
+
+<script>
+  fetch("header.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("header").innerHTML = data;
+    });
+</script>
+
+<style>
+    /* Global Styles consistent with your other pages */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    :root {
+      --primary-blue: #1E5A8E;
+      --accent-gold: #F5B942;
+      --dark-blue: #143d5e;
+      --light-gold: #f7c865;
+      --background: #ffffff;
+      --text-primary: #1a1a1a;
+      --text-secondary: #666666;
+      --border-color: #e5e5e5;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      color: var(--text-primary);
+      background: var(--background);
+    }
+    .container {
+      max-width: 100%;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+    }
+    h1, h2, h3 {
+      color: var(--primary-blue);
+      margin-bottom: 1rem;
+    }
+    p {
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+    .hero {
+      position: relative;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      overflow: hidden;
+      background: url('images/visa/GSM_skilled_migration_hero_11b46cc9.png') no-repeat center/cover;
+    }
+    .hero-overlay {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: linear-gradient(to bottom, rgba(30, 90, 142, 0.7), rgba(20, 61, 94, 0.85));
+      z-index: 1;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 100%;
+      padding: 2rem;
+    }
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+    .hero p {
+      font-size: 1.25rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      margin-right: 1rem;
+    }
+    .btn-primary {
+      background: var(--accent-gold);
+      color: white;
+    }
+    .btn-primary:hover {
+      background: var(--light-gold);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(245, 185, 66, 0.4);
+    }
+    .btn-outline {
+      background: var(--light-gold);
+      color: var(--primary-blue);
+      border: 2px solid var(--primary-blue);
+    }
+    .btn-outline:hover {
+      background: var(--primary-blue);
+      color: white;
+    }
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: white;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 2rem;
+      transition: all 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    .card-icon {
+      font-size: 2rem;
+      color: var(--accent-gold);
+      margin-bottom: 1rem;
+    }
+    .card h3 {
+      margin-bottom: 1rem;
+    }
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.25rem;
+      }
+      .hero p {
+        font-size: 1.125rem;
+      }
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1 style="color: white;">Australia Bridging Visa</h1>
+    <p style="color: white;">Stay legally in Australia while your substantive visa application is processed with the right Bridging Visa</p>
+    <div>
+      <a href="page-services.html" class="btn btn-primary">Check Eligibility</a>
+      <a href="page-contact.html" class="btn btn-outline">Book Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- Introduction -->
+<div class="container">
+  <p>
+    Bridging Visas in Australia allow you to remain lawfully in the country during the transition period between visa applications or while awaiting the outcome of your substantive visa application. These temporary visas provide varying rights including work, study, and travel based on the type of Bridging Visa granted.
+  </p>
+</div>
+<style>
+  .container {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+  }
+  .section-flex {
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+    margin-bottom: 4rem;
+    flex-wrap: wrap;
+  }
+  .content-left {
+    flex: 1 1 60%;
+  }
+  .section-image {
+    flex: 1 1 35%;
+    display: flex;
+    justify-content: center;
+  }
+  .section-image img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+  .section-title {
+    font-size: 2.4rem;
+    color: #1e4d72;
+    margin-bottom: 1.5rem;
+  }
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 2rem;
+  }
+  .card {
+    background: #f0f4f8;
+    border-radius: 12px;
+    padding: 1.8rem;
+    box-shadow: 0 4px 18px rgba(31,38,135,0.08);
+    margin-bottom: 1rem;
+  }
+  .card h3 {
+    color: #25476a;
+    margin-bottom: 1rem;
+  }
+  .card p {
+    color: #556978;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+</style>
+
+<style>
+  :root {
+    --primary-blue: #1E5A8E;
+    --background-light: #f8f9fa;
+    --white: #ffffff;
+    --text-primary: #1a1a1a;
+    --text-light: #fff;
+    --border-radius: 12px;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    margin: 0; padding: 0;
+    background: var(--background-light);
+    color: var(--text-primary);
+    line-height: 1.6;
+  }
+
+  .section {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2.5rem;
+    max-width: 100%;
+    margin: auto;
+  }
+
+  .content-left {
+    flex: 1 1 55%;
+    min-width: 280px;
+  }
+
+  .section-title {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 1.6rem;
+    color: var(--primary-blue);
+  }
+
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.8rem;
+  }
+
+  .card {
+    background: var(--white);
+    padding: 1.5rem 1.2rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+    transition: all 0.3s ease;
+  }
+
+  .card:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transform: translateY(-5px);
+  }
+
+  .card h3 {
+    color: var(--primary-blue);
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    font-size: 1.25rem;
+  }
+
+  .card p {
+    font-size: 1rem;
+    color: #444;
+    margin: 0;
+  }
+
+  .section-image {
+    flex: 1 1 38%;
+    min-width: 280px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .section-image img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    object-fit: contain;
+  }
+
+  /* Dark background for Why Choose Section */
+  .dark-bg {
+    background-color: var(--primary-blue);
+    color: var(--text-light);
+    padding: 2rem 20px;
+    border-radius: var(--border-radius);
+  }
+
+  .dark-bg .section-title {
+    color: var(--text-light);
+  }
+
+  .dark-bg .card {
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .dark-bg .card h3,
+  .dark-bg .card p {
+    color: var(--text-light);
+  }
+
+  /* Responsive */
+  @media (max-width: 991px) {
+    .content-left,
+    .section-image {
+      flex: 1 1 100%;
+      max-width: 100%;
+      margin-bottom: 2rem;
+    }
+    .cards-grid {
+      grid-template-columns: 1fr !important;
+      gap: 1.5rem !important;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .section-title {
+      font-size: 1.75rem;
+      margin-bottom: 1rem;
+    }
+    .card h3 {
+      font-size: 1.1rem;
+    }
+    .card p {
+      font-size: 0.9rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- Visa Types Section -->
+<section class="section">
+  <div class="content-left">
+    <h2 class="section-title">Types of Bridging Visas</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <h3>Bridging Visa A (Subclass 010)</h3>
+        <p>Allows you to stay in Australia lawfully if your current visa has expired and you have applied for a substantive visa. Travel outside Australia is not allowed on this visa.</p>
+      </div>
+      <div class="card">
+        <h3>Bridging Visa B (Subclass 020)</h3>
+        <p>Enables temporary travel outside Australia while awaiting a decision on your substantive visa application. You must hold Bridging Visa A to apply for this visa.</p>
+      </div>
+      <div class="card">
+        <h3>Bridging Visa C (Subclass 030)</h3>
+        <p>Granted to applicants who do not hold a substantive visa at the time of applying. Travel and work rights may be limited depending on the conditions applied.</p>
+      </div>
+      <div class="card">
+        <h3>Bridging Visa D (Subclass 040/041)</h3>
+        <p>Short-term visa granted to people who need to stay in Australia legally after their visa expires but have not yet applied for another visa.</p>
+      </div>
+      <div class="card">
+        <h3>Bridging Visa E (Subclass 050/051)</h3>
+        <p>Allows you to remain lawfully in Australia while making arrangements to leave, awaiting immigration decisions, or seeking judicial review.</p>
+      </div>
+    </div>
+  </div>
+  <div class="section-image">
+    <img src="Visa/bridging.png" alt="Bridging Visa Types" />
+  </div>
+</section>
+
+<!-- Benefits Section -->
+<section class="section dark-bg">
+  <div class="content-left">
+    <h2 class="section-title">Benefits of Bridging Visas</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <h3>Lawful Stay</h3>
+        <p>Maintain lawful status in Australia while your new visa application is being processed, avoiding illegal stay.</p>
+      </div>
+      <div class="card">
+        <h3>Work Rights</h3>
+        <p>Depending on your bridging visa conditions, you may be granted work rights to support yourself financially.</p>
+      </div>
+      <div class="card">
+        <h3>Travel Flexibility</h3>
+        <p>Some bridging visas allow you to travel outside Australia temporarily and return without losing legal status.</p>
+      </div>
+      <div class="card">
+        <h3>Time to Await Visa Decision</h3>
+        <p>Gives you the necessary time to await the outcome of your substantive visa application without leaving Australia.</p>
+      </div>
+      <div class="card">
+        <h3>Access to Services</h3>
+        <p>You may access Medicare and other government services depending on your visa conditions.</p>
+      </div>
+    </div>
+  </div>
+  <div class="section-image">
+    <img src="new/15.png" alt="Bridging Visa Benefits" />
+  </div>
+</section>
+
+<!-- Application Process Section -->
+<section class="section">
+  <div class="content-left">
+    <h2 class="section-title">How To Apply For A Bridging Visa</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <h3>1. Hold or apply for a substantive visa</h3>
+        <p>You must have already applied for or be holding a substantive visa application for eligibility.</p>
+      </div>
+      <div class="card">
+        <h3>2. Lodge your Bridging Visa application</h3>
+        <p>The Bridging Visa A is usually granted automatically on application for a substantive visa. Others require separate applications via ImmiAccount.</p>
+      </div>
+      <div class="card">
+        <h3>3. Complete any health or biometrics requirements</h3>
+        <p>Attend health checks or biometric appointments as requested by the Department of Home Affairs.</p>
+      </div>
+      <div class="card">
+        <h3>4. Await visa decision while staying lawfully</h3>
+        <p>Remain legally in Australia under your bridging visa until your substantive visa application is decided.</p>
+      </div>
+    </div>
+  </div>
+  <div class="section-image">
+    <img src="new/16.png" alt="Bridging Visa Application Process" />
+  </div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="section dark-bg">
+  <div class="content-left">
+    <h2 class="section-title" style="color: white;">Why Choose Dazire Immigration for Bridging Visa</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <h3 style="color: white;">Trusted Visa Experts</h3>
+        <p style="color: white;">Experienced in managing thousands of bridging visa applications successfully.</p>
+      </div>
+      <div class="card">
+        <h3 style="color: white;">Free Eligibility Assessment</h3>
+        <p style="color: white;">Get your eligibility assessed by specialists at no cost before applying.</p>
+      </div>
+      <div class="card">
+        <h3 style="color: white;">Complete Document Assistance</h3>
+        <p style="color: white;">Full support in preparing and submitting all Bridging Visa documents accurately.</p>
+      </div>
+      <div class="card">
+        <h3 style="color: white;">Up-to-date with Policy Changes</h3>
+        <p style="color: white;">We stay current with the latest visa regulations for smooth application success.</p>
+      </div>
+      <div class="card">
+        <h3 style="color: white;">Registered Migration Agents</h3>
+        <p style="color: white;">Our MARA-registered agents provide professional and trusted immigration assistance.</p>
+      </div>
+    </div>
+  </div>
+  <div class="section-image">
+    <img src="Visa/WhatsApp Image 2025-09-18 at 12.27.34_0b411369.jpg" alt="Why Choose Dazire Immigration" />
+  </div>
+</section>
+ 
+
+
+  <!-- Main Footer -->
+ <div id="footer"></div>
+
+<script>
+  fetch("footer.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("footer").innerHTML = data;
+    });
+</script>
+
+
+
+
+</div><!-- End Page Wrapper -->
+
+<script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="js/jquery.js"></script> 
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/odometer.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/jquery-scrolltofixed-min.js"></script>
+<script src="js/splitType.js"></script>
+<script src="js/swipper.min.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/script.js"></script>
+<script>
+    $(document).ready(function() {
+        var scroll_childs = $('.scroll-to-fixed-child');
+
+        for (var i = 0, length = scroll_childs.length; i < length; i++) {
+            var scroll_child = $(scroll_childs[i]);
+
+            scroll_child.scrollToFixed({
+                marginTop: $('header').outerHeight(true) + 10,
+                zIndex: 2,
+                spacerClass: 'd-none',
+                removeOffsets: true,
+                limit: function() {
+                    var parent = this.parents('.scroll-to-fixed-parent');
+                    return parent.offset().top + parent.outerHeight(true) - this.outerHeight(true) - 20;
+
+                }
+            });
+        }
+    });
+</script>
+
+
+</script>
+</body>
+</html>
